@@ -2,7 +2,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=3AB7A0&center=true&vCenter=true&width=600&lines=I+turn+ideas+%26+problems+into+practical+solutions.)](https://github.com/mdwasikhan54)
+<p align="center">
+  <a href="https://github.com/mdwasikhan54">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=3AB7A0&center=true&vCenter=true&width=900&height=60&lines=I+turn+ideas+%26+problems+into+practical+solutions.;I+connect+systems%2C+APIs+%26+real-world+workflows.;I+build+technology+that+actually+works.;Turning+complexity+into+clarity%2C+one+solution+at+a+time." alt="I turn ideas and problems into practical solutions." />
+  </a>
+</p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=mdwasikhan54&label=Profile+views&color=3AB7A0&style=flat)
 
